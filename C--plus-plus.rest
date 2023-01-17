@@ -5,7 +5,7 @@ Follow the steps in *Environment Setup* to install all of the required tools, th
 
 .. toctree::
    :maxdepth: 2
-   :caption: Helpful links:
+   :caption:c++:
    
    helpful-links/helpful-links
 
