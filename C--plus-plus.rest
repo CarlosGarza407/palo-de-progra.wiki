@@ -6,8 +6,7 @@ Follow the steps in *Environment Setup* to install all of the required tools, th
 .. toctree::
    :maxdepth: 2
    :caption:c++:
-   
-https://docs.google.com/document/d/1jf7UCAtLh8eVY1Svgzz6qmzz6fzpuZ3GRSz4MjLP81U/edit
+ https://docs.google.com/document/d/1jf7UCAtLh8eVY1Svgzz6qmzz6fzpuZ3GRSz4MjLP81U/edit
 
 .. toctree::
    :maxdepth: 1
